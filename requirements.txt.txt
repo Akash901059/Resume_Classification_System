@@ -1,0 +1,6 @@
+streamlit
+joblib
+PyPDF2
+python-docx
+scikit-learn==1.7.2
+nltk
